@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Coffre-Fort TP3{% endblock %} — Serveur d'authentification</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="{{ url_for('index') }}">
+        <span class="brand-icon" aria-hidden="true">🔐</span>
+        <span>
+          <strong>Coffre-Fort TP3</strong>
+          <small>420-555-AL-A26 • Serveur d'authentification</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="{{ url_for('index') }}"
+           class="nav-link {% if request.endpoint == 'index' %}active{% endif %}">
+          Journaux d'accès
+        </a>
+        <a href="{{ url_for('liste_utilisateurs') }}"
+           class="nav-link {% if request.endpoint in ['liste_utilisateurs', 'modifier_utilisateur'] %}active{% endif %}">
+          Utilisateurs
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-list" role="status" aria-live="polite">
+          {% for categorie, message in messages %}
+            <div class="flash flash-{{ categorie }}">
+              {{ message }}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Raspberry Pi — Authentification &amp; Audit uniquement (contrôle matériel délégué à l'ESP32).</p>
+    </div>
+  </footer>
+</body>
+</html>

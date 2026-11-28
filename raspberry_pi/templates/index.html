@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Journaux d'accès{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <div>
+    <h1>Journal des tentatives d'accès</h1>
+    <p class="subtitle">Historique complet des authentifications reçues par BLE, I2C ou API (du plus récent au plus ancien).</p>
+  </div>
+  <a href="{{ url_for('liste_utilisateurs') }}" class="btn btn-primary">Gérer les utilisateurs</a>
+</section>
+
+<section class="stats-grid" aria-label="Statistiques d'accès">
+  <article class="stat-card">
+    <span class="stat-label">Total des tentatives</span>
+    <strong class="stat-value">{{ stats.total }}</strong>
+  </article>
+  <article class="stat-card stat-success">
+    <span class="stat-label">Accès autorisés</span>
+    <strong class="stat-value">{{ stats.autorises }}</strong>
+  </article>
+  <article class="stat-card stat-danger">
+    <span class="stat-label">Accès refusés</span>
+    <strong class="stat-value">{{ stats.refuses }}</strong>
+  </article>
+  <article class="stat-card stat-info">
+    <span class="stat-label">Comptes actifs</span>
+    <strong class="stat-value">{{ stats.utilisateurs_actifs }} / {{ stats.utilisateurs_total }}</strong>
+  </article>
+</section>
+
+<section class="card">
+  <div class="card-header">
+    <h2>Historique des connexions</h2>
+  </div>
+  {% if journaux %}
+    <div class="table-responsive">
+      <table>
+        <thead>
+          <tr>
+            <th>Horodatage</th>
+            <th>ID utilisateur</th>
+            <th>Nom</th>
+            <th>Statut</th>
+            <th>Raison</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for log in journaux %}
+            <tr>
+              <td class="mono">{{ log.timestamp }}</td>
+              <td class="mono">{{ log.user_id }}</td>
+              <td>{{ log.nom }}</td>
+              <td>
+                {% if log.autorise %}
+                  <span class="badge badge-success">Autorisé</span>
+                {% else %}
+                  <span class="badge badge-danger">Refusé</span>
+                {% endif %}
+              </td>
+              <td>{{ log.raison }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="empty-state">Aucune tentative d'authentification enregistrée pour le moment.</p>
+  {% endif %}
+</section>
+{% endblock %}

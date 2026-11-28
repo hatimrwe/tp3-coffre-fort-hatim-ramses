@@ -1,0 +1,449 @@
+{
+  "utilisateurs": [
+    {
+      "id": "1234",
+      "nom": "Admin",
+      "pin": "5678",
+      "actif": true
+    },
+    {
+      "id": "2026",
+      "nom": "Technicien",
+      "pin": "135790",
+      "actif": true
+    },
+    {
+      "id": "9999",
+      "nom": "Ancien Employe",
+      "pin": "0000",
+      "actif": false
+    },
+    {
+      "id": "2468",
+      "nom": "Hatim",
+      "pin": "1234",
+      "actif": true
+    },
+    {
+      "id": "1111",
+      "nom": "ramses",
+      "pin": "2222",
+      "actif": true
+    }
+  ],
+  "journaux": [
+    {
+      "timestamp": "2026-11-20 09:00:00",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-20 09:05:12",
+      "user_id": "2026",
+      "nom": "Technicien",
+      "autorise": false,
+      "raison": "NIP incorrect"
+    },
+    {
+      "timestamp": "2026-11-23 17:46:04",
+      "user_id": "123456",
+      "nom": "Inconnu",
+      "autorise": false,
+      "raison": "Utilisateur inconnu"
+    },
+    {
+      "timestamp": "2026-11-23 17:46:47",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": false,
+      "raison": "NIP incorrect"
+    },
+    {
+      "timestamp": "2026-11-23 17:47:19",
+      "user_id": "0000",
+      "nom": "Inconnu",
+      "autorise": false,
+      "raison": "Utilisateur inconnu"
+    },
+    {
+      "timestamp": "2026-11-23 17:47:36",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 18:15:40",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:23:56",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:25:35",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:29:26",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:34:05",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:38:55",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:44:04",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:51:34",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:52:51",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:55:02",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:57:28",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 19:57:46",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:01:02",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:01:58",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:05:28",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": false,
+      "raison": "NIP incorrect"
+    },
+    {
+      "timestamp": "2026-11-23 20:05:40",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:10:47",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:12:44",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:15:03",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:18:45",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:25:36",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:26:18",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-23 20:31:57",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 14:58:12",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 14:59:25",
+      "user_id": "2468",
+      "nom": "Hatim",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:03:51",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:07:53",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:08:30",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:08:59",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:09:38",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:14:00",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:17:31",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:21:47",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:25:40",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:36:39",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:41:35",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:44:51",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:48:51",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 15:51:16",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 22:11:52",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-25 22:13:16",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 10:18:58",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 10:19:39",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": false,
+      "raison": "NIP incorrect"
+    },
+    {
+      "timestamp": "2026-11-27 10:20:12",
+      "user_id": "1111",
+      "nom": "ramses",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 10:26:35",
+      "user_id": "1111",
+      "nom": "ramses",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 10:27:19",
+      "user_id": "123456",
+      "nom": "Inconnu",
+      "autorise": false,
+      "raison": "Utilisateur inconnu"
+    },
+    {
+      "timestamp": "2026-11-27 10:41:46",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 10:51:40",
+      "user_id": "455555",
+      "nom": "Inconnu",
+      "autorise": false,
+      "raison": "Utilisateur inconnu"
+    },
+    {
+      "timestamp": "2026-11-27 11:07:20",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 11:07:34",
+      "user_id": "11234",
+      "nom": "Inconnu",
+      "autorise": false,
+      "raison": "Utilisateur inconnu"
+    },
+    {
+      "timestamp": "2026-11-27 11:07:48",
+      "user_id": "1234",
+      "nom": "Admin",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 14:54:37",
+      "user_id": "1111",
+      "nom": "ramses",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    },
+    {
+      "timestamp": "2026-11-27 14:55:19",
+      "user_id": "1111",
+      "nom": "ramses",
+      "autorise": true,
+      "raison": "Authentification réussie"
+    }
+  ]
+}
